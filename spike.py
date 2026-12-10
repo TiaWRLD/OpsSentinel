@@ -20,7 +20,7 @@ sentry_sdk.init(
 )
 
 agent = Agent(
-    os.getenv("MODEL", "ollama:qwen3.5:9b"),
+    os.getenv("MODEL", "ollama:qwen3.5:4b"),
     name="ops-sentinel",
     instructions=(
         "You are a read-only SRE investigator. Call tools before drawing conclusions. "
